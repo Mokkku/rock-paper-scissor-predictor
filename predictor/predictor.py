@@ -1,4 +1,4 @@
-import game
+import game.game as game
 from math import log
 
 def choose_frequent(frequencies):

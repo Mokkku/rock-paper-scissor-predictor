@@ -1,8 +1,13 @@
-from game import Game
+from game.game import Game
+from recognizer.recognizer import Recognizer
 
 def main():
-    game = Game()
-    game.play()
+    camera_feed = Recognizer()
+    game = Game(camera_feed)
+    try:
+        game.play()
+    finally:
+        camera_feed.close()
 
 if __name__ == "__main__":
     main()
